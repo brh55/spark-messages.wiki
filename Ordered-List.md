@@ -1,4 +1,3 @@
-# Ordered List
 ```
 const links = [
     'http://google.com',
