@@ -1,4 +1,3 @@
-# Unordered List
 ```
 const links = [
     'http://google.com',
