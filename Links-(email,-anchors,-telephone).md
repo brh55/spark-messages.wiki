@@ -1,4 +1,3 @@
-# Link
 ## Anchors/Links
 #### sm.link('http://google.com')
 
